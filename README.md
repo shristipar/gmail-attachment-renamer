@@ -28,6 +28,12 @@ If anything fails, the original stays. Wait for the popup to close before sendin
 - It depends on Gmail's page markup (`download_url` and `.aV3` in received mail, the selectors at the top of `draft.js` for drafts), which Google can change.
 - Nothing is sent anywhere except Gmail itself.
 
+## Publishing
+
+`store/build.sh` creates the upload zip in `dist/`. Listing text and images are in `store/`. See the [privacy policy](PRIVACY.md).
+
 ## Tests
 
 `node --test`
+
+This project is not made or endorsed by Google. Gmail is a trademark of Google LLC.
