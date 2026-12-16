@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Attachment Renamer for Gmail",
+  "version": "1.1.1",
+  "description": "Hover over a Gmail attachment to preview and rename it, in received mail and in drafts.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "downloads"],
+  "host_permissions": ["https://mail.google.com/*", "https://*.googleusercontent.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://mail.google.com/*"], "js": ["lib.js", "draft.js", "content.js"], "run_at": "document_idle" }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["popup.html"], "matches": ["https://mail.google.com/*"] }
+  ]
+}
